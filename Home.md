@@ -6,7 +6,7 @@ Now we will generate a new hash with the input "12345"
 string Hash = PBKDF2.Hash("12345");
 ```
 
-We can also verify a hash.
+Do this to verify a hash:
 ```cs
 string Hash = PBKDF2.Hash("12345");
 bool Equals = PBKDF2.Verify(Hash, "12345");//true
