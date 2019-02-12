@@ -1,12 +1,12 @@
 Welcome to the SimpleHashing wiki!
 First download the nuget package and inport the namespace "SimpleHashing".
 
-Now we will generate a new hash with the input "12345"
+Example of generating a hash with the input "12345":
 ```cs
 string Hash = PBKDF2.Hash("12345");
 ```
 
-Do this to verify a hash:
+Example of verifying a generated hash:
 ```cs
 string Hash = PBKDF2.Hash("12345");
 bool Equals = PBKDF2.Verify(Hash, "12345");//true
@@ -32,7 +32,7 @@ string Hash2 = PBKDF2.Hash(Input, 3000, 60);//With Iterations
 bool Equals = PBKDF2.Verify(Hash, Input);//Verify will automaticly detect the length
 ```
 
-Hashing a byte[].
+Hash a byte[].
 Works the same as hashing a string, but now the input and output is a byte[].
 ```cs
 byte[] Input = Encoding.UTF8.GetBytes("12345");
