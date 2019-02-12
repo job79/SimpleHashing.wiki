@@ -1,5 +1,5 @@
 ### Welcome to the SimpleHashing wiki!
-First download the nuget package and inport the namespace "SimpleHashing".
+First download the [nuget package](https://www.nuget.org/packages/SimpleHashing) and import the namespace "SimpleHashing".
 
 ### Examples of hashing a string
 Example of generating a hash with the input "12345":
