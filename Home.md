@@ -42,5 +42,14 @@ byte[] Hash = PBKDF2.Hash(Input);
 bool Equals = PBKDF2.Verify(Hash, Input);
 ```
 
-
-
+### Overloads of all functions
+Overloads of the Hash function:
+```cs
+static string Hash(string Input, int Iterations = 50000, int Length = 32)
+static byte[] Hash(byte[] Input, int Iterations = 50000, int Length = 32)
+```
+Overloads of the Verify function:
+```cs
+static bool Verify(string HashedInput, string Input, int Iterations = 50000)
+static bool Verify(byte[] HashedInput, byte[] Input, int Iterations = 50000)
+```
