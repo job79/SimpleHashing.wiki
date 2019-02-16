@@ -1,7 +1,7 @@
 ### Welcome to the SimpleHashing wiki!
-First download the [nuget package](https://www.nuget.org/packages/SimpleHashing) and import the namespace "SimpleHashing".
+First download the [nuget package](https://www.nuget.org/packages/SimpleHashing) and add the namespace "SimpleHashing".
 
-### Examples of hashing a string
+### Getting started
 Example of generating a hash with the input "12345":
 ```cs
 string Hash = PBKDF2.Hash("12345");
@@ -13,7 +13,7 @@ string Hash = PBKDF2.Hash("12345");
 bool Equals = PBKDF2.Verify(Hash, "12345");//true
 bool Equals = PBKDF2.Verify(Hash, "54321");//false
 ```
-
+### More advanced
 Specify the Iterations of PBKDF2(Default = 50000).
 Iterations need to be the same when using Verify and Hash,
 else the output will be different and Verify will return false.
